@@ -7,6 +7,16 @@ Hackathon (CoinGecko API × Superteam, Solana), AI Agents track**.
 
 Live demo: _deploy URL goes here after Vercel deploy_
 
+Demo video: _link menyusul setelah upload YouTube_
+
+## Screenshots
+
+![SOL analysis — CAUTION 100/100](public/screenshots/sol.png)
+
+![USDC analysis — CAUTION 58/100, known-issuer WARNs](public/screenshots/usdc.png)
+
+![Homepage](public/screenshots/home.png)
+
 ## What it checks (all live, no mocks)
 
 | Check | Source | Rule |
